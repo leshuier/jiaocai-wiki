@@ -2,7 +2,3 @@
 .DS_Store
 .obsidian/workspace*.json
 *.tmp
-
-# 大 PDF（原始凭证，不入库，超 GitHub 100MB 限制）
-raw/*.pdf
-raw/books/*.pdf
