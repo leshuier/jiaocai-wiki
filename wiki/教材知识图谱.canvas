@@ -1,0 +1,445 @@
+{
+  "nodes": [
+    {
+      "id": "30877432d1026706",
+      "type": "text",
+      "x": 300,
+      "y": 200,
+      "width": 250,
+      "height": 90,
+      "text": "初中教材知识图谱\n\n四本学霸手账\n+ 老谭提分绝招",
+      "color": "1"
+    },
+    {
+      "id": "d7e805da846a32c3",
+      "type": "text",
+      "x": 40,
+      "y": 60,
+      "width": 170,
+      "height": 52,
+      "text": "[[初中数学-学霸手账]]",
+      "color": "3"
+    },
+    {
+      "id": "73c8eb5bb682575e",
+      "type": "text",
+      "x": 40,
+      "y": 200,
+      "width": 170,
+      "height": 52,
+      "text": "[[初中物理-学霸手账]]",
+      "color": "5"
+    },
+    {
+      "id": "e48478dcb74f2134",
+      "type": "text",
+      "x": 40,
+      "y": 340,
+      "width": 170,
+      "height": 52,
+      "text": "[[初中物理-老谭提分绝招]]",
+      "color": "2"
+    },
+    {
+      "id": "0853964b50af03b9",
+      "type": "text",
+      "x": 40,
+      "y": 480,
+      "width": 170,
+      "height": 52,
+      "text": "[[初中英语-学霸手账]]",
+      "color": "6"
+    },
+    {
+      "id": "cbee3772a0770217",
+      "type": "text",
+      "x": 320,
+      "y": 40,
+      "width": 150,
+      "height": 46,
+      "text": "[[有理数]]",
+      "color": "4"
+    },
+    {
+      "id": "dbdde131ca3766e4",
+      "type": "text",
+      "x": 320,
+      "y": 104,
+      "width": 150,
+      "height": 46,
+      "text": "[[正数和负数]]",
+      "color": "4"
+    },
+    {
+      "id": "6c15c0c8e9df4696",
+      "type": "text",
+      "x": 320,
+      "y": 168,
+      "width": 150,
+      "height": 46,
+      "text": "[[数轴与绝对值]]",
+      "color": "4"
+    },
+    {
+      "id": "12da86a78c49ea20",
+      "type": "text",
+      "x": 320,
+      "y": 232,
+      "width": 150,
+      "height": 46,
+      "text": "[[平方根与立方根]]",
+      "color": "4"
+    },
+    {
+      "id": "348334896a68f812",
+      "type": "text",
+      "x": 320,
+      "y": 296,
+      "width": 150,
+      "height": 46,
+      "text": "[[一元二次方程]]",
+      "color": "4"
+    },
+    {
+      "id": "4d419b1b673bd475",
+      "type": "text",
+      "x": 320,
+      "y": 360,
+      "width": 150,
+      "height": 46,
+      "text": "[[勾股定理]]",
+      "color": "4"
+    },
+    {
+      "id": "b97706ca828bca03",
+      "type": "text",
+      "x": 320,
+      "y": 360,
+      "width": 150,
+      "height": 46,
+      "text": "[[声现象]]",
+      "color": "1"
+    },
+    {
+      "id": "6bd2aa399dac946d",
+      "type": "text",
+      "x": 320,
+      "y": 424,
+      "width": 150,
+      "height": 46,
+      "text": "[[光的反射与折射]]",
+      "color": "1"
+    },
+    {
+      "id": "29a279764017f2ed",
+      "type": "text",
+      "x": 320,
+      "y": 488,
+      "width": 150,
+      "height": 46,
+      "text": "[[透镜成像]]",
+      "color": "1"
+    },
+    {
+      "id": "4eaede5fe878f78e",
+      "type": "text",
+      "x": 320,
+      "y": 552,
+      "width": 150,
+      "height": 46,
+      "text": "[[力与运动]]",
+      "color": "1"
+    },
+    {
+      "id": "aed16dc0cf0b9cd7",
+      "type": "text",
+      "x": 320,
+      "y": 616,
+      "width": 150,
+      "height": 46,
+      "text": "[[压强]]",
+      "color": "1"
+    },
+    {
+      "id": "d4e518ca6eaac8d8",
+      "type": "text",
+      "x": 320,
+      "y": 680,
+      "width": 150,
+      "height": 46,
+      "text": "[[浮力]]",
+      "color": "1"
+    },
+    {
+      "id": "36e8b5359309cc62",
+      "type": "text",
+      "x": 560,
+      "y": 400,
+      "width": 150,
+      "height": 46,
+      "text": "[[提分绝招-声光篇]]",
+      "color": "4"
+    },
+    {
+      "id": "e4d58fed8a728e7e",
+      "type": "text",
+      "x": 560,
+      "y": 464,
+      "width": 150,
+      "height": 46,
+      "text": "[[提分绝招-力热篇]]",
+      "color": "4"
+    },
+    {
+      "id": "7df7ffe0297c79bf",
+      "type": "text",
+      "x": 560,
+      "y": 528,
+      "width": 150,
+      "height": 46,
+      "text": "[[提分绝招-电学篇]]",
+      "color": "4"
+    },
+    {
+      "id": "f893697b59048119",
+      "type": "text",
+      "x": 900,
+      "y": 120,
+      "width": 150,
+      "height": 46,
+      "text": "[[人称代词]]",
+      "color": "6"
+    },
+    {
+      "id": "f21449273d7cee9d",
+      "type": "text",
+      "x": 900,
+      "y": 200,
+      "width": 150,
+      "height": 46,
+      "text": "[[时态系统]]",
+      "color": "6"
+    },
+    {
+      "id": "91799e2786d37484",
+      "type": "text",
+      "x": 900,
+      "y": 280,
+      "width": 150,
+      "height": 46,
+      "text": "[[宾语从句]]",
+      "color": "6"
+    },
+    {
+      "id": "a80270815fe85df2",
+      "type": "text",
+      "x": 300,
+      "y": 760,
+      "width": 100,
+      "height": 40,
+      "text": "[[index]]"
+    },
+    {
+      "id": "8a3c0ed16bfe1684",
+      "type": "text",
+      "x": 440,
+      "y": 760,
+      "width": 120,
+      "height": 40,
+      "text": "[[overview]]"
+    },
+    {
+      "id": "f98dff7e4c6428da",
+      "type": "text",
+      "x": 600,
+      "y": 760,
+      "width": 100,
+      "height": 40,
+      "text": "[[log]]"
+    }
+  ],
+  "edges": [
+    {
+      "id": "bb81e3c29b621792",
+      "fromNode": "30877432d1026706",
+      "toNode": "d7e805da846a32c3",
+      "toEnd": "arrow",
+      "label": "学科"
+    },
+    {
+      "id": "c87a171ac826a6fc",
+      "fromNode": "30877432d1026706",
+      "toNode": "73c8eb5bb682575e",
+      "toEnd": "arrow",
+      "label": "学科"
+    },
+    {
+      "id": "5d2cce8038a39d5e",
+      "fromNode": "30877432d1026706",
+      "toNode": "e48478dcb74f2134",
+      "toEnd": "arrow",
+      "label": "提分"
+    },
+    {
+      "id": "71722f244f58d669",
+      "fromNode": "30877432d1026706",
+      "toNode": "0853964b50af03b9",
+      "toEnd": "arrow",
+      "label": "学科"
+    },
+    {
+      "id": "21a278f64f7fd633",
+      "fromNode": "d7e805da846a32c3",
+      "toNode": "cbee3772a0770217",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "d58e72e310275dff",
+      "fromNode": "d7e805da846a32c3",
+      "toNode": "dbdde131ca3766e4",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "11a11f5125227c37",
+      "fromNode": "d7e805da846a32c3",
+      "toNode": "6c15c0c8e9df4696",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e32684b27b95e909",
+      "fromNode": "d7e805da846a32c3",
+      "toNode": "12da86a78c49ea20",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "d810a485ed03241b",
+      "fromNode": "d7e805da846a32c3",
+      "toNode": "348334896a68f812",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "5d05ad7853c1f76e",
+      "fromNode": "d7e805da846a32c3",
+      "toNode": "4d419b1b673bd475",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "85813dbad3c681d0",
+      "fromNode": "73c8eb5bb682575e",
+      "toNode": "b97706ca828bca03",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "c59c0996daeee6f5",
+      "fromNode": "73c8eb5bb682575e",
+      "toNode": "6bd2aa399dac946d",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "6cfc7403d75e173e",
+      "fromNode": "73c8eb5bb682575e",
+      "toNode": "29a279764017f2ed",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "2978aa2447c462dd",
+      "fromNode": "73c8eb5bb682575e",
+      "toNode": "4eaede5fe878f78e",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "f78df0cac5e40c02",
+      "fromNode": "73c8eb5bb682575e",
+      "toNode": "aed16dc0cf0b9cd7",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "2f01b7210760474f",
+      "fromNode": "73c8eb5bb682575e",
+      "toNode": "d4e518ca6eaac8d8",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "73931bdb2a0df3db",
+      "fromNode": "e48478dcb74f2134",
+      "toNode": "36e8b5359309cc62",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "ca0fa5f6b8a88062",
+      "fromNode": "e48478dcb74f2134",
+      "toNode": "e4d58fed8a728e7e",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "bdabe898736a3566",
+      "fromNode": "e48478dcb74f2134",
+      "toNode": "7df7ffe0297c79bf",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "4f309ffea518f32c",
+      "fromNode": "0853964b50af03b9",
+      "toNode": "f893697b59048119",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "9136682575250def",
+      "fromNode": "0853964b50af03b9",
+      "toNode": "f21449273d7cee9d",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "21599e3e9c8fe21d",
+      "fromNode": "0853964b50af03b9",
+      "toNode": "91799e2786d37484",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "fbdaa35adf9c1e2a",
+      "fromNode": "30877432d1026706",
+      "toNode": "a80270815fe85df2",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "9ef307590d273e34",
+      "fromNode": "30877432d1026706",
+      "toNode": "8a3c0ed16bfe1684",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "8099f4efbacea67c",
+      "fromNode": "30877432d1026706",
+      "toNode": "f98dff7e4c6428da",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "7d1afcc4f14a3e3e",
+      "fromNode": "348334896a68f812",
+      "toNode": "7df7ffe0297c79bf",
+      "toEnd": "arrow",
+      "label": "电学计算依赖"
+    },
+    {
+      "id": "04d42f8ac2acaf12",
+      "fromNode": "4d419b1b673bd475",
+      "toNode": "4eaede5fe878f78e",
+      "toEnd": "arrow",
+      "label": "力学几何"
+    },
+    {
+      "id": "7972d33e5901a19b",
+      "fromNode": "cbee3772a0770217",
+      "toNode": "e4d58fed8a728e7e",
+      "toEnd": "arrow",
+      "label": "密度计算"
+    },
+    {
+      "id": "bd47d5552c7f47e8",
+      "fromNode": "f21449273d7cee9d",
+      "toNode": "91799e2786d37484",
+      "toEnd": "arrow",
+      "label": "主从时态"
+    }
+  ]
+}

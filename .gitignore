@@ -1,0 +1,4 @@
+# 临时 / 生成物
+.DS_Store
+.obsidian/workspace*.json
+*.tmp
