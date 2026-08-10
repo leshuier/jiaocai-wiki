@@ -1,0 +1,441 @@
+{
+  "nodes": [
+    {
+      "id": "R",
+      "type": "text",
+      "x": 40,
+      "y": 320,
+      "width": 220,
+      "height": 90,
+      "text": "🧭 初中物理摸底图谱\n会😃/半🤔/不会😵",
+      "color": "2"
+    },
+    {
+      "id": "B1",
+      "type": "text",
+      "x": 380,
+      "y": 60,
+      "width": 220,
+      "height": 40,
+      "text": "🟦 八年级上（6章）",
+      "color": "1"
+    },
+    {
+      "id": "B1C0",
+      "type": "text",
+      "x": 660,
+      "y": 60,
+      "width": 210,
+      "height": 62,
+      "text": "📏 1 机械运动\n[[机械运动]]",
+      "color": "4"
+    },
+    {
+      "id": "B1C1",
+      "type": "text",
+      "x": 660,
+      "y": 170,
+      "width": 210,
+      "height": 62,
+      "text": "🔊 2 声现象\n[[声现象]]",
+      "color": "4"
+    },
+    {
+      "id": "B1C2",
+      "type": "text",
+      "x": 660,
+      "y": 280,
+      "width": 210,
+      "height": 62,
+      "text": "🧊 3 物态变化",
+      "color": "4"
+    },
+    {
+      "id": "B1C3",
+      "type": "text",
+      "x": 660,
+      "y": 390,
+      "width": 210,
+      "height": 62,
+      "text": "🌈 4 光现象\n[[光的反射与折射]]",
+      "color": "4"
+    },
+    {
+      "id": "B1C4",
+      "type": "text",
+      "x": 660,
+      "y": 500,
+      "width": 210,
+      "height": 62,
+      "text": "🔍 5 透镜应用\n[[透镜成像]]",
+      "color": "4"
+    },
+    {
+      "id": "B1C5",
+      "type": "text",
+      "x": 660,
+      "y": 610,
+      "width": 210,
+      "height": 62,
+      "text": "⚖️ 6 质量密度",
+      "color": "4"
+    },
+    {
+      "id": "B2",
+      "type": "text",
+      "x": 380,
+      "y": 440,
+      "width": 220,
+      "height": 40,
+      "text": "🟩 八年级下（6章）",
+      "color": "3"
+    },
+    {
+      "id": "B2C0",
+      "type": "text",
+      "x": 660,
+      "y": 440,
+      "width": 210,
+      "height": 62,
+      "text": "💪 7 力\n[[力]]",
+      "color": "4"
+    },
+    {
+      "id": "B2C1",
+      "type": "text",
+      "x": 660,
+      "y": 550,
+      "width": 210,
+      "height": 62,
+      "text": "🏃 8 运动和力\n[[力与运动]]",
+      "color": "4"
+    },
+    {
+      "id": "B2C2",
+      "type": "text",
+      "x": 660,
+      "y": 660,
+      "width": 210,
+      "height": 62,
+      "text": "🧱 9 压强\n[[压强]]",
+      "color": "4"
+    },
+    {
+      "id": "B2C3",
+      "type": "text",
+      "x": 660,
+      "y": 770,
+      "width": 210,
+      "height": 62,
+      "text": "🚢 10 浮力\n[[浮力]]",
+      "color": "4"
+    },
+    {
+      "id": "B2C4",
+      "type": "text",
+      "x": 660,
+      "y": 880,
+      "width": 210,
+      "height": 62,
+      "text": "⚡ 11 功和机械能\n[[功和机械能]]",
+      "color": "4"
+    },
+    {
+      "id": "B2C5",
+      "type": "text",
+      "x": 660,
+      "y": 990,
+      "width": 210,
+      "height": 62,
+      "text": "⚙️ 12 简单机械\n[[简单机械]]",
+      "color": "4"
+    },
+    {
+      "id": "B3",
+      "type": "text",
+      "x": 380,
+      "y": 820,
+      "width": 220,
+      "height": 40,
+      "text": "🟧 九年级（10章）",
+      "color": "5"
+    },
+    {
+      "id": "B3C0",
+      "type": "text",
+      "x": 660,
+      "y": 820,
+      "width": 210,
+      "height": 62,
+      "text": "🔥 13 内能",
+      "color": "4"
+    },
+    {
+      "id": "B3C1",
+      "type": "text",
+      "x": 660,
+      "y": 930,
+      "width": 210,
+      "height": 62,
+      "text": "🚗 14 内能的利用",
+      "color": "4"
+    },
+    {
+      "id": "B3C2",
+      "type": "text",
+      "x": 660,
+      "y": 1040,
+      "width": 210,
+      "height": 62,
+      "text": "🔌 15 电流和电路\n[[电流和电路]]",
+      "color": "4"
+    },
+    {
+      "id": "B3C3",
+      "type": "text",
+      "x": 660,
+      "y": 1150,
+      "width": 210,
+      "height": 62,
+      "text": "⚡ 16 电压电阻",
+      "color": "4"
+    },
+    {
+      "id": "B3C4",
+      "type": "text",
+      "x": 660,
+      "y": 1260,
+      "width": 210,
+      "height": 62,
+      "text": "📈 17 欧姆定律\n[[欧姆定律]]",
+      "color": "4"
+    },
+    {
+      "id": "B3C5",
+      "type": "text",
+      "x": 660,
+      "y": 1370,
+      "width": 210,
+      "height": 62,
+      "text": "💡 18 电功率\n[[电功率]]",
+      "color": "4"
+    },
+    {
+      "id": "B3C6",
+      "type": "text",
+      "x": 660,
+      "y": 1480,
+      "width": 210,
+      "height": 62,
+      "text": "🔌 19 生活用电",
+      "color": "4"
+    },
+    {
+      "id": "B3C7",
+      "type": "text",
+      "x": 660,
+      "y": 1590,
+      "width": 210,
+      "height": 62,
+      "text": "🧲 20 电与磁",
+      "color": "4"
+    },
+    {
+      "id": "B3C8",
+      "type": "text",
+      "x": 660,
+      "y": 1700,
+      "width": 210,
+      "height": 62,
+      "text": "📡 21 信息传递",
+      "color": "4"
+    },
+    {
+      "id": "B3C9",
+      "type": "text",
+      "x": 660,
+      "y": 1810,
+      "width": 210,
+      "height": 62,
+      "text": "🔋 22 能源",
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-R-B1",
+      "fromNode": "R",
+      "toNode": "B1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B1-B1C0",
+      "fromNode": "B1",
+      "toNode": "B1C0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B1-B1C1",
+      "fromNode": "B1",
+      "toNode": "B1C1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B1-B1C2",
+      "fromNode": "B1",
+      "toNode": "B1C2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B1-B1C3",
+      "fromNode": "B1",
+      "toNode": "B1C3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B1-B1C4",
+      "fromNode": "B1",
+      "toNode": "B1C4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B1-B1C5",
+      "fromNode": "B1",
+      "toNode": "B1C5",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-R-B2",
+      "fromNode": "R",
+      "toNode": "B2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B2-B2C0",
+      "fromNode": "B2",
+      "toNode": "B2C0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B2-B2C1",
+      "fromNode": "B2",
+      "toNode": "B2C1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B2-B2C2",
+      "fromNode": "B2",
+      "toNode": "B2C2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B2-B2C3",
+      "fromNode": "B2",
+      "toNode": "B2C3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B2-B2C4",
+      "fromNode": "B2",
+      "toNode": "B2C4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B2-B2C5",
+      "fromNode": "B2",
+      "toNode": "B2C5",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-R-B3",
+      "fromNode": "R",
+      "toNode": "B3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C0",
+      "fromNode": "B3",
+      "toNode": "B3C0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C1",
+      "fromNode": "B3",
+      "toNode": "B3C1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C2",
+      "fromNode": "B3",
+      "toNode": "B3C2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C3",
+      "fromNode": "B3",
+      "toNode": "B3C3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C4",
+      "fromNode": "B3",
+      "toNode": "B3C4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C5",
+      "fromNode": "B3",
+      "toNode": "B3C5",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C6",
+      "fromNode": "B3",
+      "toNode": "B3C6",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C7",
+      "fromNode": "B3",
+      "toNode": "B3C7",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C8",
+      "fromNode": "B3",
+      "toNode": "B3C8",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e-B3-B3C9",
+      "fromNode": "B3",
+      "toNode": "B3C9",
+      "fromSide": "right",
+      "toSide": "left"
+    }
+  ]
+}
