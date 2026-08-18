@@ -1,40 +1,20 @@
-# laotan 老谭物理教学法（技能包）
+---
+name: laotan
+description: |
+  兼容入口。老谭教学法已拆成原子 skill：laotan-three-levers（听不懂/生活讲）、laotan-combo-four（口诀/绝招必须四件套）、laotan-freq-priority（复习排序）、laotan-mother-problem（母题变式）、laotan-dianbo（点拨避坑）。用户提到老谭/提分绝招/物理口诀时优先激活对应原子 skill，不要再把 148 条塞进一次回复。
+---
 
-> 源自《老谭物理·提分绝招》（谭清军，好课在线，148 个提分绝招）
+# 老谭物理（已拆分）
 
-## 这是什么
+请改用：
 
-一个 **opencode 技能（skill）**：把老谭物理的"3 大杠杆 + 148 口诀 + 考频排序 + 讲题五步法"
-封装成 AI 助手可直接调用的教学法。用 `/laotan` 触发后，讲题、辅导提分、命制提分方案都按老谭心法走。
+| 场景 | skill |
+|---|---|
+| 听不懂、用生活讲 | `laotan-three-levers` |
+| 要口诀/绝招 | `laotan-combo-four` |
+| 先复习哪 | `laotan-freq-priority` |
+| 母题/变式 | `laotan-mother-problem` |
+| 易错点拨 | `laotan-dianbo` |
 
-## 在其他设备安装
-
-1. 把本目录的 `SKILL.md` 复制到目标设备的一个技能目录，例如：
-
-   - opencode（用户级）：`~/.config/opencode/skills/laotan/SKILL.md`
-   - 或项目级：`<仓库>/.opencode/skills/laotan/SKILL.md`
-
-2. **重启 opencode 会话**（技能列表是启动时缓存的）
-
-3. 输入 `/laotan` 即可调用
-
-## 取材边界（重要）
-
-本技能只取材于**老谭教材**《老谭物理·提分绝招》（`raw/books/physics.pdf` / `raw/ocr/physics.txt`，235 页）。
-其他三本《学霸手账》（math/wuli/yingyu）是另一作者体系，本技能不使用其内容。
-
-## 依赖的知识图谱
-
-完整的口诀明细（148 个绝招、3 年考频数据）在同一个仓库的：
-
-- `wiki/methods/提分绝招-声光篇.md`（绝招 1-28）
-- `wiki/methods/提分绝招-力热篇.md`（绝招 29-100）
-- `wiki/methods/提分绝招-电学篇.md`（绝招 106-148）
-- `wiki/老谭物理-精神内核.md`
-
-建议连同本仓库一起拉取，技能与知识图谱配套使用效果最佳。
-
-## 文件来源
-
-- 本体：`/home/test/.config/opencode/skills/laotan/SKILL.md`
-- 本目录副本与源文件 md5 一致（`59eb6f6f81693144c64846ea90380705`）
+口诀明细：`wiki/methods/提分绝招-*.md`
+构建产物：`books/laotan-physics/`

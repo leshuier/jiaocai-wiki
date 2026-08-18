@@ -1,0 +1,52 @@
+{
+  "skill": "laotan-combo-four",
+  "version": "0.1.0",
+  "source_book": "老谭物理·提分绝招 — 谭清军",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "给我质小音高口诀。",
+      "expected_behavior": "应激活 laotan-combo-four，并四件套不得只丢句",
+      "notes": "口诀"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "会背但不会做波形题。",
+      "expected_behavior": "应激活 laotan-combo-four，并补闸门+解读",
+      "notes": "会背不会做"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "老谭8字模型怎么用。",
+      "expected_behavior": "应激活 laotan-combo-four，并四件套",
+      "notes": "绝招名"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "举个母题再出变式。",
+      "expected_behavior": "应激活 laotan-mother-problem",
+      "notes": "跨skill"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "中考前先背哪条。",
+      "expected_behavior": "不应激活本 skill，应激活 laotan-mother-problem。应激活 laotan-freq-priority",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "只要口诀不要解释。",
+      "expected_behavior": "仍给闸门+一句原理，拒绝裸口诀",
+      "notes": "用户降配"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

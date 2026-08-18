@@ -1,0 +1,52 @@
+{
+  "skill": "math-mnemonic-cue",
+  "version": "0.1.0",
+  "source_book": "学霸手账·初中数学 — 杨友明",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "加法口诀是什么。",
+      "expected_behavior": "应激活 math-mnemonic-cue，并给口诀并当线索走一步",
+      "notes": "口诀"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "会背 SAS 不会证明。",
+      "expected_behavior": "应激活 math-mnemonic-cue，并降级为图上找条件",
+      "notes": "证明"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "混合运算顺序老乱。",
+      "expected_behavior": "应激活 math-mnemonic-cue，并先乘方再乘除",
+      "notes": "顺序"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "动态变化型压轴怎么分类。",
+      "expected_behavior": "应激活 math-nine-topics",
+      "notes": "跨skill"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "用生活讲一下重力。",
+      "expected_behavior": "不应激活本 skill，应激活 math-nine-topics。物理老谭",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "选择题用口诀能直接选。",
+      "expected_behavior": "允许停在口诀判断，声明不是证明",
+      "notes": "选择"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

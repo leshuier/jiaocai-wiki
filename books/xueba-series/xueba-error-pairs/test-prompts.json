@@ -1,0 +1,52 @@
+{
+  "skill": "xueba-error-pairs",
+  "version": "0.1.0",
+  "source_book": "学霸手账 — 杨友明",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "主格宾格总搞反。",
+      "expected_behavior": "应激活 xueba-error-pairs，并成对对照",
+      "notes": "搞反"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "中考易错点帮我整理。",
+      "expected_behavior": "应激活 xueba-error-pairs，并成对标识",
+      "notes": "易错"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "He mixes up real and virtual images.",
+      "expected_behavior": "应激活 xueba-error-pairs，并成对",
+      "notes": "mix up"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "这道题乘法算错了。",
+      "expected_behavior": "计算失误不是易混",
+      "notes": "算错"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "光线到底存不存在？老谭怎么点拨的。",
+      "expected_behavior": "不应激活本 skill，应激活 laotan-dianbo。应激活 laotan-dianbo",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "完全没学过定语从句。",
+      "expected_behavior": "知识缺口先学，不成对",
+      "notes": "缺口"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

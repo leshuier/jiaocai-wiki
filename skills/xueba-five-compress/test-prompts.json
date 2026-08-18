@@ -1,0 +1,52 @@
+{
+  "skill": "xueba-five-compress",
+  "version": "0.1.0",
+  "source_book": "学霸手账 — 杨友明",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "孩子物理公式背了就忘，家长问怎么记。",
+      "expected_behavior": "应激活 xueba-five-compress，并五选一，优先红膜或浓缩",
+      "notes": "记不住"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "光学太抽象，看字没画面。",
+      "expected_behavior": "应激活 xueba-five-compress，并选图示/漫画",
+      "notes": "太抽象"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "一条定理太长记不住。",
+      "expected_behavior": "应激活 xueba-five-compress，并选拆分",
+      "notes": "太长"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "这道压强计算怎么算。",
+      "expected_behavior": "纯计算不选记忆法",
+      "notes": "诱饵计算"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "用红膜测这张时态表。",
+      "expected_behavior": "不应激活本 skill，应激活 xueba-hongmo-quiz。应激活 xueba-hongmo-quiz",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "会做但算不完，想换方法。",
+      "expected_behavior": "可能是必要难度要磨，不急着压缩",
+      "notes": "做不出vs心累"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

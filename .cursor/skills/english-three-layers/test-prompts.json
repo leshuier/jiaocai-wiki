@@ -1,0 +1,52 @@
+{
+  "skill": "english-three-layers",
+  "version": "0.1.0",
+  "source_book": "学霸手账·初中英语 — 杨友明",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "语法不会，完形总错。",
+      "expected_behavior": "应激活 english-three-layers，并先定层",
+      "notes": "语法"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "这是词法还是从句问题。",
+      "expected_behavior": "应激活 english-three-layers，并三层路由",
+      "notes": "哪一层"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "Which grammar layer is this mistake?",
+      "expected_behavior": "应激活 english-three-layers，并定层",
+      "notes": "layer"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "任务型阅读有什么技巧。",
+      "expected_behavior": "应激活 english-exam-beats",
+      "notes": "跨skill"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "红膜测这张表。",
+      "expected_behavior": "不应激活本 skill，应激活 english-exam-beats。应激活 xueba-hongmo-quiz",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "作文又语法又语篇。",
+      "expected_behavior": "先定句法层，并声明识别≠产出",
+      "notes": "作文"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

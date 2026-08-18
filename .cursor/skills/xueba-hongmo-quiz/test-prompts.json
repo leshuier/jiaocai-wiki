@@ -1,0 +1,52 @@
+{
+  "skill": "xueba-hongmo-quiz",
+  "version": "0.1.0",
+  "source_book": "学霸手账 — 杨友明",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "周末用红膜测代词格表。",
+      "expected_behavior": "应激活 xueba-hongmo-quiz，并遮说揭闭环",
+      "notes": "红膜"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "孩子说时态会了，帮我自测。",
+      "expected_behavior": "应激活 xueba-hongmo-quiz，并遮盖开口",
+      "notes": "自测"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "Cover the formula sheet and quiz him.",
+      "expected_behavior": "应激活 xueba-hongmo-quiz，并cover-recall",
+      "notes": "英文"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "第一次讲什么是浮力。",
+      "expected_behavior": "新课不用红膜",
+      "notes": "新课"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "记不住该用图还是拆分？",
+      "expected_behavior": "不应激活本 skill，应激活 xueba-five-compress。应激活 xueba-five-compress",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "屏幕上看 OCR 没有红膜。",
+      "expected_behavior": "改口头/纸条遮盖仍可调用",
+      "notes": "介质失效"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

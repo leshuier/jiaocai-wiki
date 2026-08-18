@@ -1,0 +1,52 @@
+{
+  "skill": "laotan-dianbo",
+  "version": "0.1.0",
+  "source_book": "老谭物理·提分绝招 — 谭清军",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "真空能传超声波吗。",
+      "expected_behavior": "应激活 laotan-dianbo，并点拨介质",
+      "notes": "超声"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "光线是实际存在的吗。",
+      "expected_behavior": "应激活 laotan-dianbo，并理想模型",
+      "notes": "光线"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "老谭点拨易错。",
+      "expected_behavior": "应激活 laotan-dianbo，并避坑",
+      "notes": "点拨"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "英语主格宾格搞反。",
+      "expected_behavior": "应激活 xueba-error-pairs",
+      "notes": "跨skill"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "一重二弹三摩怎么用。",
+      "expected_behavior": "不应激活本 skill，应激活 xueba-error-pairs。应激活 laotan-combo-four",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "书里这节没有点拨栏目。",
+      "expected_behavior": "可退回易错成对，声明不是硬点拨",
+      "notes": "无点拨"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

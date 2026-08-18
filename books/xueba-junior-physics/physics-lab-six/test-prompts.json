@@ -1,0 +1,52 @@
+{
+  "skill": "physics-lab-six",
+  "version": "0.1.0",
+  "source_book": "学霸手账·初中物理 — 杨友明",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "测量平均速度实验注意写什么。",
+      "expected_behavior": "应激活 physics-lab-six，并六段+注意",
+      "notes": "实验注意"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "探究题步骤总漏。",
+      "expected_behavior": "应激活 physics-lab-six，并六段查缺",
+      "notes": "探究"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "Help me fill the lab report.",
+      "expected_behavior": "应激活 physics-lab-six，并six sections",
+      "notes": "lab"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "画出折射光线。",
+      "expected_behavior": "应激活 physics-three-diagrams",
+      "notes": "跨skill"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "用生活讲压强。",
+      "expected_behavior": "不应激活本 skill，应激活 physics-three-diagrams。应激活 laotan-three-levers",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "真正要在家做实验没有器材。",
+      "expected_behavior": "可给注意原则，声明纸面模板≠动手",
+      "notes": "动手"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}

@@ -1,0 +1,52 @@
+{
+  "skill": "laotan-freq-priority",
+  "version": "0.1.0",
+  "source_book": "老谭物理·提分绝招 — 谭清军",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "中考前物理先抓什么。",
+      "expected_behavior": "应激活 laotan-freq-priority，并考频×缺口",
+      "notes": "冲刺"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "148条背不完怎么排序。",
+      "expected_behavior": "应激活 laotan-freq-priority，并明星口诀",
+      "notes": "排序"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "What to review first for physics zhongkao?",
+      "expected_behavior": "应激活 laotan-freq-priority，并priority",
+      "notes": "英文"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "这道波形题用哪招。",
+      "expected_behavior": "应激活 laotan-combo-four",
+      "notes": "跨skill"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "光线是不是真的存在。",
+      "expected_behavior": "不应激活本 skill，应激活 laotan-combo-four。应激活 laotan-dianbo",
+      "notes": "跨 skill 混淆诱饵"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "孩子还不会读刻度尺但想背199口诀。",
+      "expected_behavior": "读数缺口优先",
+      "notes": "缺口覆盖考频"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "盲测因并行子代理资源耗尽未另开 agent；设计符合 darwin 格式，待 darwin-skill 补测。"
+}
