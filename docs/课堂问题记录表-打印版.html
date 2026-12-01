@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>课堂问题记录表 · 打印版</title>
+<style>
+  :root { --line:#999; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; color:#111; }
+
+  .sheet { page-break-after:always; }
+  .sheet:last-child { page-break-after:auto; }
+
+  /* ============ 页头 ============ */
+  .head { display:flex; align-items:baseline; gap:2mm; margin-bottom:2mm; }
+  .head h1 { font-size:15pt; letter-spacing:1px; margin-right:6mm; }
+  .head .blank { border-bottom:1px solid #111; display:inline-block; min-width:12mm; height:5mm; }
+  .head span { font-size:10pt; white-space:nowrap; }
+  .meta { margin-bottom:1.5mm; }
+  .meta .leg { font-size:8.5pt; color:#333; }
+  .meta .leg b { color:#111; }
+  .meta .hint { font-size:8pt; color:#666; }
+
+  /* ============ 通用表格 ============ */
+  table { width:100%; border-collapse:collapse; table-layout:fixed; }
+  th, td { border:1px solid var(--line); }
+
+  /* ============ 课表格 ============ */
+  table.grid { }
+  table.grid thead th { height:9mm; font-size:10pt; vertical-align:middle; text-align:center; }
+  table.grid thead th.day { width:18mm; }
+  table.grid td.day { width:18mm; text-align:center; font-weight:bold; font-size:10pt; vertical-align:middle; }
+  table.grid td.lesson { height:29mm; vertical-align:top; padding:1.5mm 2mm; }
+  table.grid td.lesson .sub { font-size:9pt; color:#333; font-weight:bold; }
+  table.grid td.elec { background:#f1f1f1; }
+  table.grid td.elec .sub { color:#888; }
+
+  /* ============ 钩子表 ============ */
+  h2 { font-size:11.5pt; margin:3mm 0 1.5mm; }
+  h2 .en { font-weight:normal; font-size:8.5pt; color:#555; margin-left:3mm; }
+  table.hook th { height:7mm; font-size:9.5pt; vertical-align:middle; text-align:center; }
+  table.hook td { height:18mm; vertical-align:top; padding:1mm 2mm; font-size:9.5pt; }
+  table.hook td.night { text-align:center; font-weight:bold; white-space:nowrap; }
+  table.hook td.hookq { }
+  table.hook td.check { text-align:center; font-size:14pt; color:#999; }
+
+  /* ============ 复盘 ============ */
+  .review { border:1px solid var(--line); padding:1.5mm 3mm; font-size:9.5pt; }
+  .review h3 { font-size:10.5pt; margin-bottom:0.5mm; }
+  .review p { margin:1mm 0; }
+  .review .u { border-bottom:1px solid #111; display:inline-block; min-width:8mm; }
+  .review ol { margin:0.5mm 0 0 5mm; }
+  .review ol li { height:5mm; list-style-position:outside; }
+  .review .qline { border-bottom:1px solid #111; height:5mm; margin-top:1mm; }
+
+  /* ============ 底部小抄 ============ */
+  .cheat { margin-top:2mm; border:1px dashed #aaa; padding:1.5mm 3mm; font-size:8pt; color:#333;
+           display:flex; gap:6mm; }
+  .cheat h4 { font-size:8.5pt; margin-bottom:0.5mm; }
+  .cheat ul { margin-left:4mm; line-height:1.45; }
+  .cheat .col { flex:1; }
+
+  @media print {
+    @page { size:A4 landscape; margin:8mm 11mm 8mm 11mm; }
+    html,body { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1: 课堂记录表 ================= -->
+<div class="sheet">
+  <div class="head">
+    <h1>课堂问题记录表</h1>
+    <span>第 <span class="blank">&nbsp;</span> 周</span>
+    <span>姓名: <span class="blank" style="min-width:20mm">&nbsp;</span></span>
+    <span>日期: <span class="blank" style="min-width:8mm">&nbsp;</span> 月 <span class="blank" style="min-width:8mm">&nbsp;</span> 日 ~ <span class="blank" style="min-width:8mm">&nbsp;</span> 月 <span class="blank" style="min-width:8mm">&nbsp;</span> 日</span>
+  </div>
+  <div class="meta">
+    <div class="leg">符号:<b>❓</b> 卡住不会 &nbsp;·&nbsp; <b>💡</b> 灵感好问题 &nbsp;·&nbsp; <b>✅</b> 课上已解决 &nbsp;·&nbsp; 写法:<b>科目 + 符号 + 关键词(≤8字)</b>,例:数学 ❓第2问跳步</div>
+    <div class="hint">浅灰格 = 音体美劳 / 校本 / 班会等弹性课,只记 💡 即可,不硬凑。</div>
+  </div>
+
+  <table class="grid">
+    <thead>
+      <tr>
+        <th class="day">星期</th><th>第1节</th><th>第2节</th><th>第3节</th><th>第4节</th><th>第5节</th><th>第6节</th><th>第7节</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="day">周一</td>
+        <td class="lesson"><span class="sub">英语</span></td>
+        <td class="lesson elec"><span class="sub">音乐</span></td>
+        <td class="lesson"><span class="sub">数学</span></td>
+        <td class="lesson"><span class="sub">物理</span></td>
+        <td class="lesson elec"><span class="sub">体健</span></td>
+        <td class="lesson"><span class="sub">语文</span></td>
+        <td class="lesson"><span class="sub">道法</span></td>
+      </tr>
+      <tr>
+        <td class="day">周二</td>
+        <td class="lesson"><span class="sub">数学</span></td>
+        <td class="lesson"><span class="sub">道法</span></td>
+        <td class="lesson elec"><span class="sub">体健</span></td>
+        <td class="lesson"><span class="sub">化学</span></td>
+        <td class="lesson"><span class="sub">语文</span></td>
+        <td class="lesson elec"><span class="sub">美术</span></td>
+        <td class="lesson elec"><span class="sub">班会心理</span></td>
+      </tr>
+      <tr>
+        <td class="day">周三</td>
+        <td class="lesson elec"><span class="sub">劳动</span></td>
+        <td class="lesson"><span class="sub">语文</span></td>
+        <td class="lesson"><span class="sub">语文</span></td>
+        <td class="lesson"><span class="sub">数学</span></td>
+        <td class="lesson"><span class="sub">历史</span></td>
+        <td class="lesson elec"><span class="sub">体健</span></td>
+        <td class="lesson elec"><span class="sub">综合实践</span></td>
+      </tr>
+      <tr>
+        <td class="day">周四</td>
+        <td class="lesson"><span class="sub">语文</span></td>
+        <td class="lesson"><span class="sub">英语</span></td>
+        <td class="lesson"><span class="sub">数学</span></td>
+        <td class="lesson"><span class="sub">化学</span></td>
+        <td class="lesson"><span class="sub">物理</span></td>
+        <td class="lesson"><span class="sub">道法</span></td>
+        <td class="lesson elec"><span class="sub">体健</span></td>
+      </tr>
+      <tr>
+        <td class="day">周五</td>
+        <td class="lesson"><span class="sub">物理</span></td>
+        <td class="lesson"><span class="sub">化学</span></td>
+        <td class="lesson"><span class="sub">英语</span></td>
+        <td class="lesson"><span class="sub">语文</span></td>
+        <td class="lesson elec"><span class="sub">校本</span></td>
+        <td class="lesson"><span class="sub">数学</span></td>
+        <td class="lesson"><span class="sub">历史</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ================= PAGE 2: 钩子表 + 复盘 ================= -->
+<div class="sheet">
+  <h2>🎯 明日预告钩子<span class="en">前一晚问完 AI"挖坑"后填写 · 睡前想 10 分钟 · 次日带进课堂等答案 · 下课回来核对</span></h2>
+  <table class="hook">
+    <thead>
+      <tr><th style="width:26mm">前一晚</th><th style="width:34mm">明天有课的科目</th><th>钩子问题(今晚先想,明天课堂等答案)</th><th style="width:30mm">课后核对 ✅/❓</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="night">周一晚</td><td>&nbsp;</td><td class="hookq">&nbsp;</td><td class="check"></td></tr>
+      <tr><td class="night">周二晚</td><td>&nbsp;</td><td class="hookq">&nbsp;</td><td class="check"></td></tr>
+      <tr><td class="night">周三晚</td><td>&nbsp;</td><td class="hookq">&nbsp;</td><td class="check"></td></tr>
+      <tr><td class="night">周四晚</td><td>&nbsp;</td><td class="hookq">&nbsp;</td><td class="check"></td></tr>
+      <tr><td class="night">周五晚 / 周末</td><td>&nbsp;</td><td class="hookq">&nbsp;</td><td class="check"></td></tr>
+    </tbody>
+  </table>
+
+  <h2>📌 本周复盘<span class="en">周五放学后 3 分钟</span></h2>
+  <div class="review">
+    <h3>本周统计</h3>
+    <p>本周 ❓ <span class="u">&nbsp;</span> 个 · 已解决 <span class="u">&nbsp;</span> 个(问过 AI <span class="u">&nbsp;</span> 个)· 半懂已补 <span class="u">&nbsp;</span> 个 · 遗留 <span class="u">&nbsp;</span> 个</p>
+    <p>□ 白天 ❓ 都已讲透并写回记录表 &nbsp;&nbsp;&nbsp;&nbsp; □ 钩子问题都带进课堂验证了</p>
+    <h3>遗留问题(下周一前清零)</h3>
+    <ol>
+      <li>&nbsp;</li>
+      <li>&nbsp;</li>
+    </ol>
+    <h3>本周最值钱的一个问题(讲给家人听)</h3>
+    <div class="qline"></div>
+  </div>
+
+  <div class="cheat">
+    <div class="col">
+      <h4>白天 · 好问题"七式"(想不出时对着问)</h4>
+      <ul>
+        <li>❓ 卡点:①老师哪步跳过去了?②我自己讲一遍卡在哪?③做到第几步断的?</li>
+        <li>💡 价值:④为什么这样规定/解?⑤和以前学的是一回事吗?⑥条件一换还成立吗?⑦考试坑在哪?</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>晚上 · AI 三问(每天只挑 1 门主科)</h4>
+      <ul>
+        <li>① 白天 ❓ → 讲透并写回,❓ 变 ✅</li>
+        <li>② 复盘今天 → 让 AI 当考官:先考后讲,3 句话总结 + 我复述</li>
+        <li>③ 预告明天 → 让 AI 挖坑:重点 + 坑 + 1 个课前思考题(填到上方钩子表)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -2,3 +2,7 @@
 .DS_Store
 .obsidian/workspace*.json
 *.tmp
+
+# 打包产物 / 未命名临时笔记
+*.zip
+wiki/Untitled*.base
